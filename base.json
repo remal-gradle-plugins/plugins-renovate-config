@@ -48,6 +48,15 @@
       "description": [
         "classgraph 5.x+ requires JDK 17+; these projects support Java 11"
       ]
+    },
+    {
+      "matchPackageNames": [
+        "ghcr.io/making/kagami"
+      ],
+      "pinDigests": false,
+      "description": [
+        "Kagami publishes no version tags; digest pinning adds churn without meaning"
+      ]
     }
   ],
   "customManagers": [
